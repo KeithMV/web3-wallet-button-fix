@@ -1,0 +1,26 @@
+{
+  "name": "web3-wallet-button-fix",
+  "version": "1.0.0",
+  "description": "Fix for stuck Connect Wallet button in Web3Modal v5 + Wagmi v2",
+  "author": "Keith Vose",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "wagmi": "^2.0.0",
+    "@web3modal/wagmi": "^5.0.0"
+  },
+  "keywords": [
+    "web3",
+    "wagmi",
+    "web3modal",
+    "wallet",
+    "ethereum",
+    "react",
+    "walletconnect",
+    "metamask"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KeithMV/web3-wallet-button-fix"
+  }
+}
